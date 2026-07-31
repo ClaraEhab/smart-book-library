@@ -29,7 +29,7 @@ public:
     }
 };
 int main()
-{ ebook e1(5,"jfvhj","jrgfgu" );
+{ ebook e1(5,"hamlet","shakespeare" );
 e1.passbook(e1);
 
     return 0;
