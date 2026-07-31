@@ -1,0 +1,36 @@
+#include <iostream>
+
+using namespace std;
+class book{
+protected:
+    string title;
+    string author;
+public:
+    book(string t, string a){
+    title=t;
+    author=a;
+    }
+   virtual void displayinfo(){
+    cout<< "the book title is: "<<title<< " and the book author is: "<<author<<endl;
+    }
+};
+class ebook:public book{
+protected:
+    int filesize;
+public:
+    ebook(int f , string t, string a):book(t,a){
+    filesize=f;
+    }
+    void displayinfo()override{
+    cout<< "the book title is: "<<title<< " and the book author is: "<<author<< " file size is: "<<filesize <<endl;
+    }
+    void passbook(book bo){
+    cout<< "the book title is: "<<title<< " and the book author is: "<<author<< " file size is: "<<filesize <<endl;
+    }
+};
+int main()
+{ ebook e1(5,"jfvhj","jrgfgu" );
+e1.passbook(e1);
+
+    return 0;
+}
